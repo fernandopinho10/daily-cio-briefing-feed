@@ -1451,5 +1451,30 @@ AI Generated</description>
     <pubDate>Sat, 28 Nov 2026 11:30:29 +0000</pubDate>
     <itunes:duration>530</itunes:duration>
   </item>
+  <item>
+    <title>Ransomware's Record November, Australia Lets Users Sue AI Providers | Daily CIO Briefing — Nov 29, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+November closed as the busiest ransomware month of 2026, and the attackers walked in through remote-support tools like ScreenConnect. Australia passed a Digital Duty of Care law that lets users sue AI providers, Google put a human checkpoint between outside AI agents and Workspace data, Amazon's Trainium 3 beat Nvidia on cost per token, SAP is weighing 10,000 job cuts in an AI restructuring, Anthropic let Claude rewrite its own core API in Rust, and Belgium halted a nearly finished Google data center over a revoked permit.
+
+Chapters:
+00:05 Cold open and intro
+00:22 Rundown
+00:50 Ransomware hits a 2026 high through remote-support tools
+02:30 Australia passes a duty of care law for AI providers
+03:31 Google puts a human checkpoint on AI agents in Workspace
+04:26 Trainium 3 beats Nvidia on cost per token
+05:06 SAP weighs 10,000 job cuts in an AI restructuring
+06:11 Anthropic lets Claude rewrite its own core API in Rust
+06:47 Belgium halts a nearly finished Google data center
+07:15 What to watch
+07:43 Recap and sign-off
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-7c3444b2-fa19-46e9-b9c2-4442f1af3b85.mp3" length="4452059" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-7c3444b2-fa19-46e9-b9c2-4442f1af3b85</guid>
+    <pubDate>Sun, 29 Nov 2026 11:30:44 +0000</pubDate>
+    <itunes:duration>556</itunes:duration>
+  </item>
 </channel>
 </rss>
