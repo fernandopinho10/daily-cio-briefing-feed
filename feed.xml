@@ -1499,5 +1499,30 @@ AI Generated</description>
     <pubDate>Mon, 30 Nov 2026 11:30:46 +0000</pubDate>
     <itunes:duration>543</itunes:duration>
   </item>
+  <item>
+    <title>Altman Joins AWS on Stage at re:Invent, Forrester Warns Most CIOs Will Miss AI ROI Targets | Daily CIO Briefing — Dec 1, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Sam Altman walked onto Amazon's stage at AWS re:Invent 2026, where Matt Garman bet the whole cloud on the agentic era with three frontier agents and on-premises AI Factories. Forrester warns more than half of CIOs will miss their AI ROI targets in 2027, a Rhysida affiliate used an AI coding assistant to attack hospitals and schools, and Britain's Department for Work and Pensions took systems offline after a cyberattack. Plus: the PwC–AWS three-year agentic AI deal, enterprise AI spending hitting a $176.8 billion run rate, and privacy regulators telling you that you own whatever your AI agents do with personal data.
+
+Chapters:
+00:05 Cold open and intro
+00:18 Rundown
+00:52 AWS re:Invent CEO keynote
+01:57 Forrester: most CIOs will miss AI ROI targets
+02:41 Rhysida affiliate used AI coding assistant
+03:26 UK DWP attack, easyDNS AWS keys, GeoServer patch
+04:06 PwC and AWS three-year agentic AI deal
+04:52 Enterprise AI spending hits $176.8B run rate
+05:32 Privacy regulators: you own what your agents do
+06:17 What to watch
+06:45 Closing recap
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-d7944add-038b-43cf-8351-4963673852bd.mp3" length="4051694" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-d7944add-038b-43cf-8351-4963673852bd</guid>
+    <pubDate>Tue, 01 Dec 2026 11:30:20 +0000</pubDate>
+    <itunes:duration>506</itunes:duration>
+  </item>
 </channel>
 </rss>
