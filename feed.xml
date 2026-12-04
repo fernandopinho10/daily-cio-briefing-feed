@@ -1573,5 +1573,29 @@ AI Generated</description>
     <pubDate>Thu, 03 Dec 2026 11:30:56 +0000</pubDate>
     <itunes:duration>473</itunes:duration>
   </item>
+  <item>
+    <title>Post-Quantum Encryption Goes Urgent, Nvidia's Huang Grilled in the Senate | Daily CIO Briefing — Dec 4, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+The U.S. government says frontier AI is now good enough at math to threaten today's encryption, and eight tech giants are backing an urgent move to post-quantum standards. Meanwhile, Nvidia's Jensen Huang admits chips were smuggled into China after a bruising Senate hearing, ransomware logs its worst month on record, Salesforce drops its favorite AI metric, Snowflake deepens its Microsoft bet, Google sets a February deadline for workplace AI agents, and a senator calls for pausing advanced AI altogether.
+
+Chapters:
+0:05 Cold open
+0:21 Today on the briefing
+0:38 Post-quantum encryption goes urgent
+1:37 Huang grilled in the Senate
+2:24 Ransomware's record November
+3:16 Salesforce changes how it measures AI
+3:59 Snowflake bets on Microsoft
+4:35 Google sets an agent deadline
+5:12 A senator calls for an AI pause
+5:57 What to watch and sign-off
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-21dd9342-0385-4021-88e0-b2eff40bd69b.mp3" length="3795460" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-21dd9342-0385-4021-88e0-b2eff40bd69b</guid>
+    <pubDate>Fri, 04 Dec 2026 11:31:02 +0000</pubDate>
+    <itunes:duration>474</itunes:duration>
+  </item>
 </channel>
 </rss>
