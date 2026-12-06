@@ -1622,5 +1622,32 @@ AI Generated</description>
     <pubDate>Sat, 05 Dec 2026 11:27:56 +0000</pubDate>
     <itunes:duration>476</itunes:duration>
   </item>
+  <item>
+    <title>AWS Declares Agents the Cloud's New Customers, Mixpanel Breach Hits Analytics | Daily CIO Briefing — Dec 6, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+AWS wrapped re:Invent 2026 by declaring AI agents the cloud's new super users, with Greenlight guardrails, the Ergo model, and agent identities to match. Mixpanel disclosed a breach through an open-source flaw, a critical TeamCity bug was exploited within a day of its patch, ManageEngine fixed a 9.8 remote code execution flaw, Salesforce put CRM workflows inside ChatGPT, and Jensen Huang told Nvidia staff he does not believe in succession planning.
+
+Chapters:
+00:05 Cold open and intro
+00:18 Intro
+00:24 Rundown
+00:46 AWS re:Invent bets on AI agents
+02:06 Mixpanel breach
+03:00 TeamCity exploited in 24 hours
+04:05 ManageEngine critical RCE
+04:58 Salesforce CRM in ChatGPT
+05:42 Nvidia: Huang on succession
+06:36 What to watch
+07:12 Recap and sign-off
+
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-b4188610-5987-4ff9-99ac-e632efb3cfc3.mp3" length="4764344" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-b4188610-5987-4ff9-99ac-e632efb3cfc3</guid>
+    <pubDate>Sun, 06 Dec 2026 11:28:34 +0000</pubDate>
+    <itunes:duration>595</itunes:duration>
+  </item>
 </channel>
 </rss>
