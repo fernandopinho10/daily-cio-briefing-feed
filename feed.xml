@@ -1755,5 +1755,33 @@ AI Generated</description>
     <pubDate>Thu, 10 Dec 2026 11:28:30 +0000</pubDate>
     <itunes:duration>699</itunes:duration>
   </item>
+  <item>
+    <title>Nestlé Confirms Breach as Hackers Demand $80M, Google's Gemini Agent Goes Global | Daily CIO Briefing — Dec 11, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Nestlé confirms a data breach under an $80 million extortion demand, Google takes its Gemini agent global with Claude and OpenAI models inside, and a $44.6 billion Anthropic data center pauses over financing. Plus: 87% of tech leaders can't report what their AI agents cost, Samsung pays $14.5 billion for data-center cooling, agents now out-read humans on documentation sites, and NIST rewrites its privacy framework for machine-learning inference.
+
+Chapters:
+0:05 Cold open — $80 million by December 26
+0:27 The rundown
+0:58 Nestlé confirms breach, identity data claimed
+1:38 Google's Gemini agent goes global, minis and rival models
+2:23 Nscale pauses $44.6B Anthropic data center
+3:06 87% can't tell the CFO what agents cost
+3:50 Samsung's $14.5B cooling acquisition
+4:30 Agents out-read humans on documentation
+5:05 NIST Privacy Framework 1.1 and AI inference risk
+5:44 What to watch — HCP Terraform, CISA 2015, NemesIIS deadline
+6:08 Recap and sign-off
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-f864901e-8f0d-484a-9f5c-93ff6a8f217a.mp3" length="4428037" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-f864901e-8f0d-484a-9f5c-93ff6a8f217a</guid>
+    <pubDate>Fri, 11 Dec 2026 11:28:00 +0000</pubDate>
+    <itunes:duration>553</itunes:duration>
+  </item>
 </channel>
 </rss>
