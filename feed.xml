@@ -1783,5 +1783,33 @@ AI Generated</description>
     <pubDate>Fri, 11 Dec 2026 11:28:00 +0000</pubDate>
     <itunes:duration>553</itunes:duration>
   </item>
+  <item>
+    <title>Nvidia Rents Its AI Systems, Agents Approve Decisions Nobody Can Undo | Daily CIO Briefing — Dec 12, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Nvidia will rent, not sell, its newest Vera Rubin systems to regional cloud providers, keeping ownership and inspection rights. EY finds 41% of companies let AI agents approve major decisions while only 6% can reliably undo their mistakes, and Deloitte confirms a US payroll data breach. Plus: a second Microsoft IIS flaw under active attack, California prepares an emergency AI shutoff, two-thirds of planned Texas data centers have no customer yet, and Claude Duet switches on for Team plans on December 17 unless an owner opts out.
+
+Chapters:
+0:05 Cold open — the computers come with a landlord
+0:26 The rundown
+0:52 Nvidia rents Vera Rubin, keeps ownership
+1:41 41% delegate to agents, 6% can undo
+2:26 Deloitte confirms payroll breach
+3:11 Second Microsoft IIS flaw exploited — patch this weekend
+3:57 California's emergency AI shutoff order
+4:38 Texas data centers: two-thirds have no customer
+5:18 Claude Duet auto-enables December 17
+5:55 What to watch — patch deadlines, Duet, ERCOT
+6:16 Recap and sign-off
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-b4674000-a9e5-47cd-ac91-20b0f4fad13c.mp3" length="4468073" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-b4674000-a9e5-47cd-ac91-20b0f4fad13c</guid>
+    <pubDate>Sat, 12 Dec 2026 11:28:32 +0000</pubDate>
+    <itunes:duration>558</itunes:duration>
+  </item>
 </channel>
 </rss>
