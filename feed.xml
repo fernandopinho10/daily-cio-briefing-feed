@@ -1838,5 +1838,32 @@ AI Generated</description>
     <pubDate>Sun, 13 Dec 2026 11:28:15 +0000</pubDate>
     <itunes:duration>553</itunes:duration>
   </item>
+  <item>
+    <title>Azure's Eleven-Hour Outage, OpenAI's Enterprise Miss | Daily CIO Briefing — Dec 14, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Azure's eleven-hour storage outage exposed how many services share one foundation, and OpenAI missed its enterprise target by 42% as Google and Anthropic open their agents to everyone. Plus: Salesforce, ServiceNow, Workday and SAP start metering agent actions, a $500M fiber order shows the physical limits of AI capacity, Britain moves on Meta's WhatsApp agent rules, ransomware crews pile onto the Microsoft IIS flaw, and ServiceNow pitches a three-month CRM exit.
+
+Chapters:
+0:05 Cold open — Azure's eleven-hour outage
+0:47 Azure Storage outage: one host agent, a dozen services down
+1:37 OpenAI's 42% enterprise miss
+2:15 Agents get a meter: Salesforce, ServiceNow, Workday, SAP
+2:56 Black Box's $500M hyperscaler fiber order
+3:29 UK CMA investigates Meta over WhatsApp agents
+4:05 NemesIIS: ransomware crews exploit the IIS flaw
+4:51 ServiceNow's three-month Salesforce exit pitch
+5:30 What to watch: Oracle earnings, HashiCorp, CMA
+5:56 Recap
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-c89f97a9-8c4f-4ac1-8443-44c5af2cd035.mp3" length="4187818" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-c89f97a9-8c4f-4ac1-8443-44c5af2cd035</guid>
+    <pubDate>Mon, 14 Dec 2026 11:27:52 +0000</pubDate>
+    <itunes:duration>523</itunes:duration>
+  </item>
 </channel>
 </rss>
