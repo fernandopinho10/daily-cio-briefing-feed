@@ -1865,5 +1865,32 @@ AI Generated</description>
     <pubDate>Mon, 14 Dec 2026 11:27:52 +0000</pubDate>
     <itunes:duration>523</itunes:duration>
   </item>
+  <item>
+    <title>Oracle Cloud Up 80%, Cloudflare's $8.6B CPU Deal | Daily CIO Briefing — Dec 15, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Oracle's cloud revenue jumped 80% while its backlog shrank and spending hit a record, Cloudflare signed an $8.6 billion deal built mostly on CPUs, and OpenAI's Skydive put a voice agent in control of the Mac desktop. Plus ClickHouse's $25 billion valuation, the Akira ransomware takedown, an AI-assisted campaign that backdoored 81 US government servers in 13 hours, and why the CIO-CHRO partnership is weakening just as AI needs it most.
+
+Chapters:
+0:00 Introduction
+0:54 Oracle's cloud surge and the bill
+1:46 Cloudflare's $8.6B CPU bet
+2:34 OpenAI Skydive voice agent
+3:23 ClickHouse at $25 billion
+4:02 Akira ransomware disrupted
+4:45 NemesIIS hits government servers
+5:31 The CIO-CHRO gap
+6:17 What to watch
+6:38 Recap
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-3550599a-7bec-4445-98c7-0a7cd64cbdb5.mp3" length="4492095" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-3550599a-7bec-4445-98c7-0a7cd64cbdb5</guid>
+    <pubDate>Tue, 15 Dec 2026 11:28:47 +0000</pubDate>
+    <itunes:duration>561</itunes:duration>
+  </item>
 </channel>
 </rss>
