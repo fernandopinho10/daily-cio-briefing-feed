@@ -1920,5 +1920,33 @@ AI Generated</description>
     <pubDate>Wed, 16 Dec 2026 11:28:19 +0000</pubDate>
     <itunes:duration>504</itunes:duration>
   </item>
+  <item>
+    <title>Only 24% of C-Suites Share AI Accountability, Google Titanium Finds 100 Zero-Days | Daily CIO Briefing — Dec 17, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Gartner finds only 24% of C-suites share accountability for AI workforce readiness, Salesforce rebuilds Marketing Cloud around AI agents, and 96% of enterprises plan higher AI budgets in 2027. Plus CoreWeave's $4.3 billion GPU loan, Google's Titanium finding 100+ zero-days in 48 hours, NemesIIS ransomware encrypting in 57 seconds, and Redis revoking its package signing key after a build-system breach.
+
+Chapters:
+0:05 Cold open — the accountability gap
+0:20 Rundown
+0:47 Gartner: C-suite accountability for AI talent
+1:29 Salesforce Marketing Cloud agents
+2:17 Wipro: 96% raise AI spending in 2027
+2:54 CoreWeave and TeraWulf: AI capacity financing
+3:25 Google Gemini Titanium zero-days
+4:05 NemesIIS ransomware — patch and investigate
+4:46 Redis breach and signing-key rotation
+5:23 What to watch
+5:45 Recap and sign-off
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-ef0e8e3e-f94e-4958-8669-523d10674c54.mp3" length="4147781" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-ef0e8e3e-f94e-4958-8669-523d10674c54</guid>
+    <pubDate>Thu, 17 Dec 2026 11:28:10 +0000</pubDate>
+    <itunes:duration>518</itunes:duration>
+  </item>
 </channel>
 </rss>
