@@ -1976,5 +1976,31 @@ AI Generated</description>
     <pubDate>Fri, 18 Dec 2026 11:29:00 +0000</pubDate>
     <itunes:duration>534</itunes:duration>
   </item>
+  <item>
+    <title>Microsoft Pulls Quantum-Safe Deadline to 2027, Google Launches Gemini Helium | Daily CIO Briefing — Dec 19, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Microsoft pulls quantum-safe encryption to the end of 2027 because AI is attacking the math, Google launches Gemini Helium for high-volume agent work, and OpenAI finds its own researchers identified their agent's most important decisions only half the time. Plus ServiceNow and Mitel patch deadlines, California's new software tax, Nvidia telling AI clouds to police their customers' customers, and a warning that data centers could be cut first to prevent blackouts.
+
+Chapters:
+00:05 Cold open and rundown
+00:46 Microsoft accelerates post-quantum cryptography
+01:36 Google Gemini Helium
+02:24 Agent oversight: OpenAI and Anthropic
+03:22 ServiceNow and Mitel patches
+04:14 California software tax
+05:03 Nvidia and neocloud vetting
+05:54 PJM power warning
+06:45 What to watch and recap
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-bd04afc9-eef4-439b-9334-d5d9dff022e7.mp3" length="4804380" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-bd04afc9-eef4-439b-9334-d5d9dff022e7</guid>
+    <pubDate>Sat, 19 Dec 2026 11:28:13 +0000</pubDate>
+    <itunes:duration>600</itunes:duration>
+  </item>
 </channel>
 </rss>
