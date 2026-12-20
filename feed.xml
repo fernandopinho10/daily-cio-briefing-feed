@@ -2030,5 +2030,33 @@ AI Generated</description>
     <pubDate>Sun, 20 Dec 2026 11:29:00 +0000</pubDate>
     <itunes:duration>619</itunes:duration>
   </item>
+  <item>
+    <title>Agents Take Over Enterprise AI, Azure's Eleven-Hour Outage | Weekly CIO Briefing — Week of Dec 14, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+This is the Weekly CIO Briefing — your weekly summary of the stories that mattered most for the week of December 14, 2026. Agents now produce 76% of enterprise AI output and vendors are metering every action; Azure's eleven-hour outage traced to a latent defect triggered by Microsoft's own security scan; the physical race for AI capacity, from Oracle's surge to memory sold out for 2027; AI on both sides of security, from Allstate's disclosure to Google's 100 zero-days; and governance moving from principles to records in the C-suite, in court, and in Congress.
+
+Hear the Daily CIO Briefing every morning: https://open.spotify.com/show/3BWso0uipoE7JxrU4XuTU4
+
+Chapters:
+0:00 Cold open: this is the weekly summary
+0:45 The week in five stories
+1:15 Agents take over enterprise AI, and the meter turns on
+3:30 Azure's eleven-hour outage: what Microsoft's review says
+5:30 The physical race for AI capacity
+7:45 Security: AI on both sides
+9:45 Governance catches up
+11:15 What to watch next week
+11:50 Recap and sign-off
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-3463c7bb-a2e3-4c96-a12d-8d1dd405f2d2.mp3" length="5324854" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-3463c7bb-a2e3-4c96-a12d-8d1dd405f2d2</guid>
+    <pubDate>Sun, 20 Dec 2026 17:49:16 +0000</pubDate>
+    <itunes:duration>665</itunes:duration>
+  </item>
 </channel>
 </rss>
