@@ -2138,5 +2138,31 @@ AI Generated</description>
     <pubDate>Wed, 23 Dec 2026 11:28:13 +0000</pubDate>
     <itunes:duration>546</itunes:duration>
   </item>
+  <item>
+    <title>AI Layoffs Backfire, SAP Chases Pigment | Daily CIO Briefing — Dec 24, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+AI layoffs are being quietly reversed at a premium, SAP is negotiating exclusively to buy Pigment and make it its planning centerpiece, and Sam Altman is asking Washington for a federal agency that can cap model capability. Plus OpenAI's invite-only Voyager program, the real story behind the viral neuralese claim, a hijacked Python package whose credential stealer crashed on its own bug, and AWS widening Graviton5 and European AI inference.
+
+Chapters:
+00:05 AI layoffs backfire
+01:51 SAP chases Pigment
+02:48 OpenAI Voyager
+03:37 Altman wants a federal AI agency
+04:31 Neuralese: claim vs. reality
+05:45 PyMilvus supply-chain hijack
+06:44 AWS Graviton5 and EU inference
+07:33 What to watch
+08:04 Recap
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-416d010a-e115-4aca-b3e0-3b18b2446970.mp3" length="5501015" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-416d010a-e115-4aca-b3e0-3b18b2446970</guid>
+    <pubDate>Thu, 24 Dec 2026 11:31:11 +0000</pubDate>
+    <itunes:duration>687</itunes:duration>
+  </item>
 </channel>
 </rss>
