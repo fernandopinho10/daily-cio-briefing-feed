@@ -2164,5 +2164,32 @@ AI Generated</description>
     <pubDate>Thu, 24 Dec 2026 11:31:11 +0000</pubDate>
     <itunes:duration>687</itunes:duration>
   </item>
+  <item>
+    <title>CIO AI Budgets Surge 23%, New York's Data Center Law | Daily CIO Briefing — Dec 25, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+CIO AI budgets are set to grow 23% in 2027 with Anthropic named the top partner, New York signs a tough data center law, and Cloudflare reports a 3,000% jump in incident response calls as AI attacks target test environments. Plus agent kill switches from ServiceNow, AWS and Salesforce, the ZeroTier breach rebuild, a Dutch ban on Meta AI glasses, and why AI returns are arriving without end-to-end transformation.
+
+Chapters:
+00:05 Introduction
+00:56 CIO AI budgets surge, Anthropic on top
+02:03 New York signs data center law
+03:10 Cloudflare: AI attacks and the 3,000% jump
+04:10 Agent passports and kill switches
+05:01 ZeroTier breach: rebuild your networks
+05:56 Dutch court bans Meta AI glasses
+06:45 AI returns without transformation
+07:42 What to watch
+08:05 Recap and sign-off
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-e65d1531-12ed-4ff5-a925-f80963aad1ee.mp3" length="5629132" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-e65d1531-12ed-4ff5-a925-f80963aad1ee</guid>
+    <pubDate>Fri, 25 Dec 2026 11:30:03 +0000</pubDate>
+    <itunes:duration>703</itunes:duration>
+  </item>
 </channel>
 </rss>
