@@ -2,7 +2,7 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
 <channel>
   <title>Daily CIO Briefing</title>
-  <itunes:author>Fernando Pinho</itunes:author><itunes:owner><itunes:name>Fernando Pinho</itunes:name><itunes:email>carol.goldenstein@gmail.com</itunes:email></itunes:owner><description>What every CIO needs to know, in about seven minutes. Daily briefing on cybersecurity, enterprise AI, cloud infrastructure, and IT leadership — for CIOs, CISOs, and technology executives. New episodes every morning. Follow the show so you never miss the stories that matter to your board. Hosted by Carol.</description>
+  <itunes:author>Fernando Pinho</itunes:author><itunes:owner><itunes:name>Fernando Pinho</itunes:name><itunes:email>carol.goldenstein@gmail.com</itunes:email></itunes:owner><description>What every CIO needs to know, in about seven minutes. Daily briefing on cybersecurity, enterprise AI, cloud infrastructure, and IT leadership — for CIOs, CTOs, CISOs, and technology executives. New episodes every morning. Follow the show so you never miss the stories that matter to your board. Hosted by Carol. If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho</description>
   <language>en</language>
   <itunes:explicit>false</itunes:explicit>
   <atom:link href="https://fernandopinho10.github.io/daily-cio-briefing-feed/feed.xml" rel="self" type="application/rss+xml" />
