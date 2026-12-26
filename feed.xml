@@ -2191,5 +2191,32 @@ AI Generated</description>
     <pubDate>Fri, 25 Dec 2026 11:30:03 +0000</pubDate>
     <itunes:duration>703</itunes:duration>
   </item>
+  <item>
+    <title>Coinbase's Christmas Exploit, SK Hynix's $10 Billion AI Bet | Daily CIO Briefing — Dec 26, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Coinbase patches a Christmas deposit bug while analysts track roughly $80 million in withdrawals the company has not confirmed, SK hynix commits $10 billion to a 2027 AI and semiconductor fund, and McKinsey answers a 30-fold jump in token use with dashboards instead of caps. Plus Cohere and Aleph Alpha close their sovereign AI combination, Orange and Morrison sign their French data center venture, Ivanti tells customers to rotate every shared secret, and California starts taxing SaaS on January 1.
+
+Chapters:
+00:05 Introduction
+00:46 Coinbase and the Christmas exploit
+01:31 SK hynix puts $10 billion behind AI chips
+02:21 McKinsey and the token bill
+03:10 Cohere and Aleph Alpha close sovereign AI deal
+04:00 Orange and Morrison sign French data center venture
+04:47 Ivanti: rotate every shared secret
+05:41 California starts taxing SaaS
+06:33 What to watch
+07:10 Recap and sign-off
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-5f590ba9-4d40-45cd-bfae-5bc98b8a4781.mp3" length="5172716" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-5f590ba9-4d40-45cd-bfae-5bc98b8a4781</guid>
+    <pubDate>Sat, 26 Dec 2026 11:30:02 +0000</pubDate>
+    <itunes:duration>646</itunes:duration>
+  </item>
 </channel>
 </rss>
