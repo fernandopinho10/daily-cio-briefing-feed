@@ -2297,5 +2297,33 @@ AI Generated</description>
     <pubDate>Mon, 28 Dec 2026 11:30:22 +0000</pubDate>
     <itunes:duration>582</itunes:duration>
   </item>
+  <item>
+    <title>OpenAI Reportedly Misses Its Targets, Citrix Tells Customers to Rotate Secrets | Daily CIO Briefing — Dec 29, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+OpenAI reportedly missed its fourth-quarter targets while burning $13.5 billion in a quarter, AWS previewed managed OpenAI agents on Bedrock under customer identity controls, and Citrix told every Endpoint Management cloud customer to rotate secrets after a Christmas Eve intrusion. Plus South Korea's agent privacy liability guide, a $5.25 billion bond closing for Anthropic's Kentucky campus, Mistral's November sandbox breach, and new numbers on how few enterprises are getting agent ROI at scale.
+
+Chapters:
+0:05 Cold open
+0:24 Rundown
+0:48 OpenAI reportedly misses its targets
+1:38 AWS previews Bedrock Managed Agents for OpenAI
+2:27 Citrix: rotate every secret
+3:20 South Korea: the business answers for its agents
+4:09 $5.25 billion for Anthropic's Kentucky campus
+4:52 Mistral's sandbox breach
+5:41 Agent scale vs. agent ROI
+6:28 What to watch
+7:02 Recap
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-e1906359-3510-41aa-a4c4-f2abb8b41d1e.mp3" length="4724307" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-e1906359-3510-41aa-a4c4-f2abb8b41d1e</guid>
+    <pubDate>Tue, 29 Dec 2026 11:28:20 +0000</pubDate>
+    <itunes:duration>590</itunes:duration>
+  </item>
 </channel>
 </rss>
