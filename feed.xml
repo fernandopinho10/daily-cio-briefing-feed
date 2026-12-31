@@ -2353,5 +2353,33 @@ AI Generated</description>
     <pubDate>Wed, 30 Dec 2026 11:28:40 +0000</pubDate>
     <itunes:duration>555</itunes:duration>
   </item>
+  <item>
+    <title>Oracle Borrows $15.7B for OpenAI Chips, State AI Laws Switch On | Daily CIO Briefing — Dec 31, 2026</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Oracle reportedly borrows up to $15.7 billion from Broadcom to buy OpenAI's Jalapeño chips and lease them back, Microsoft puts rival frontier models side by side in one tenant with a data-retention clause to read, and a hyperscaler signs a 15-year deal for a gigawatt of Texas power. Plus AWS taking new GPU capacity out of enterprise discounts, state AI laws switching on January 1, the Zoho and 37signals breaches handing phishers real invoice data, and attackers signing in through a trusted IT integration.
+
+Chapters:
+0:05 Cold open
+0:25 Rundown
+0:51 Oracle's reported $15.7B chip loan
+1:45 Microsoft's multi-model menu
+2:28 Bring your own power
+3:16 AWS discount carve-out
+4:00 State AI laws switch on
+4:41 Zoho and 37signals breaches
+5:29 The trusted integration problem
+6:08 What to watch
+6:30 Recap
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-cb145fe8-e465-4e69-8466-a372e558d0dc.mp3" length="4636227" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-cb145fe8-e465-4e69-8466-a372e558d0dc</guid>
+    <pubDate>Thu, 31 Dec 2026 11:28:23 +0000</pubDate>
+    <itunes:duration>579</itunes:duration>
+  </item>
 </channel>
 </rss>
