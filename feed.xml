@@ -2381,5 +2381,32 @@ AI Generated</description>
     <pubDate>Thu, 31 Dec 2026 11:28:23 +0000</pubDate>
     <itunes:duration>579</itunes:duration>
   </item>
+  <item>
+    <title>Xcel's $8 Billion Hyperscaler Power Deal, Grok 5 Enters Beta | Daily CIO Briefing — Jan 1, 2027</title>
+    <description>What every CIO needs to know, in about seven minutes. Hosted by Carol.
+
+Xcel Energy signs an $8 billion, 4.4-gigawatt power deal with an unnamed hyperscaler, Grok 5 enters beta for selected enterprise teams, and Microsoft and AWS reset AI and support pricing on January 1. Plus: Foxit customers told to delete stolen Entra secrets, OpenAI confirms Codex sent local code with analytics off, NIST moves up the P-256 and Ed25519 retirement by eight years, and the FCC authorizes 88,000 orbital data centers.
+
+Chapters:
+00:05 Cold open
+00:52 Xcel's $8B hyperscaler power deal
+01:44 Grok 5 enters beta
+02:34 Microsoft and AWS pricing resets
+03:28 Foxit Entra secrets stolen
+04:18 Codex sent local code with analytics off
+05:11 NIST moves up P-256 and Ed25519 retirement
+06:08 FCC authorizes 88,000 orbital data centers
+06:53 What to watch
+07:17 Recap and sign-off
+
+If you enjoy the show, please leave a rating on Spotify — it helps other leaders find us.
+If you enjoy the show, buy me a caipirinha: https://www.paypal.me/FMarquesAlvesPinho
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/946902605166768/ecc9d59c-167d-43bb-b794-616ceb0896e7/ep-bbc71d0e-9b22-4c48-8301-2f7fc24140b4.mp3" length="5060614" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-bbc71d0e-9b22-4c48-8301-2f7fc24140b4</guid>
+    <pubDate>Fri, 01 Jan 2027 11:29:07 +0000</pubDate>
+    <itunes:duration>632</itunes:duration>
+  </item>
 </channel>
 </rss>
